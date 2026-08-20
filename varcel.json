@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "builds": [
+    { "src": "monitor.html", "use": "@vercel/static" },
+    { "src": "monitor-style.css", "use": "@vercel/static" },
+    { "src": "monitor-script.js", "use": "@vercel/static" }
+  ],
+  "routes": [
+    { "src": "/(.*)", "dest": "/monitor.html" }
+  ]
+}
